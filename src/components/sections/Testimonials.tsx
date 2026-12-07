@@ -98,7 +98,7 @@ export default function Testimonials({ t, lang }: { t: Dict["testimonials"]; lan
                     {item.photo && <Image src={item.photo} alt="" fill sizes="3rem" className="object-cover" />}
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className="block font-display text-lg leading-tight text-ink">{item.name}</span>
+                    <span className="block text-base font-semibold leading-tight text-ink">{item.name}</span>
                     <span className="mt-0.5 block text-xs leading-snug text-muted">{item.role[lang]}</span>
                   </span>
                   <span aria-hidden className="-mb-3 font-display text-6xl leading-none text-gold">

@@ -74,7 +74,7 @@ export default function Agenda({
                     {d.items.map((item) => (
                       <li key={item} className="flex gap-3">
                         <span aria-hidden className="mt-[0.6em] size-1.5 shrink-0 rounded-full bg-gold dark:bg-[#E2C985]" />
-                        <span className="font-display text-xl leading-snug md:text-[1.375rem]">{item}</span>
+                        <span className="text-base font-semibold leading-snug md:text-lg">{item}</span>
                       </li>
                     ))}
                   </ul>

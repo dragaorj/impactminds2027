@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { Google_Sans } from "next/font/google";
+import { Open_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { getDictionary, hasLocale, htmlLang, locales } from "@/lib/i18n";
 import InlineScript from "@/components/InlineScript";
@@ -10,13 +10,16 @@ import { privacyCopy, privacyPath } from "@/lib/privacy";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
-const gloock = localFont({
-  src: "../fonts/Gloock-Regular.woff2",
-  variable: "--font-gloock",
+// Titles: Reasons, the Latimpacto brand typeface (supplied by Latimpacto).
+const reasons = localFont({
+  src: "../fonts/Reasons-Regular.woff2",
+  variable: "--font-reasons",
   display: "swap",
 });
 
-const googleSans = Google_Sans({
+// Subtitles and text: Open Sans (Regular and Semibold), the Latimpacto brand
+// font. It keeps the --font-gsans variable the whole site already reads.
+const googleSans = Open_Sans({
   subsets: ["latin", "latin-ext"],
   variable: "--font-gsans",
   display: "swap",
@@ -78,7 +81,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       lang={htmlLang[lang]}
       // The site has its own languages: no browser translation prompt.
       translate="no"
-      className={`${gloock.variable} ${googleSans.variable}`}
+      className={`${reasons.variable} ${googleSans.variable}`}
       data-theme="light"
       suppressHydrationWarning
     >

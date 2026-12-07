@@ -57,7 +57,7 @@ export default function Launches({ t, locale }: { t: Dict["launches"]; locale: s
           ))}
         </div>
 
-        <p className="mx-auto mt-12 max-w-[58ch] text-center font-display text-xl leading-snug text-ink md:mt-16 md:text-2xl" data-reveal>
+        <p className="mx-auto mt-12 max-w-[58ch] text-center text-lg font-semibold leading-snug text-ink md:mt-16 md:text-xl" data-reveal>
           {t.closing}
         </p>
       </div>

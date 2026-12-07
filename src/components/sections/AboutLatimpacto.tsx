@@ -20,7 +20,7 @@ export default function AboutLatimpacto({ t }: { t: Dict["latimpacto"] }) {
           <h2 id="latimpacto-title" className="mt-5 font-display text-[calc(clamp(min(2.5rem,10vw),6vw,5.25rem)-1px)] leading-[1] text-ink">
             {t.name}
           </h2>
-          <p className="mt-4 font-display text-[clamp(1.375rem,2.6vw,2.25rem)] leading-tight text-balance text-gold" data-nosplit>
+          <p className="mt-4 text-[clamp(1.125rem,1.9vw,1.625rem)] font-semibold leading-snug text-balance text-gold" data-nosplit>
             {t.tagline}
           </p>
           <div className="mt-8 max-w-[62ch] space-y-5 text-lg leading-relaxed text-ink-2">

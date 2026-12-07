@@ -38,7 +38,7 @@ export default function Sponsor({ t, lang }: { t: Dict["sponsor"]; locale: strin
                   <span aria-hidden className="w-[2ch] shrink-0 font-display text-[clamp(2rem,3vw,2.75rem)] leading-none text-brand">
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <span className="font-display text-[clamp(1.25rem,1.8vw,1.625rem)] leading-snug text-ink">{b}</span>
+                  <span className="text-[clamp(1.0625rem,1.4vw,1.25rem)] font-semibold leading-snug text-ink">{b}</span>
                 </li>
               ))}
             </ol>

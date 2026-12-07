@@ -224,7 +224,7 @@ export default function Editions({
       <div className={container}>
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           {!asPage && <H2 id="edicoes-title">{t.title}</H2>}
-          <p className={`font-display text-brand ${asPage ? "text-3xl md:text-4xl" : "text-2xl md:text-3xl"}`} aria-live="polite" data-nosplit>
+          <p className={`font-semibold text-brand ${asPage ? "text-2xl md:text-3xl" : "text-xl md:text-2xl"}`} aria-live="polite" data-nosplit>
             {current.city} <span className="text-terra">{current.year}</span>
           </p>
         </div>

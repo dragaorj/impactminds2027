@@ -17,11 +17,12 @@ export const links = {
   // Official 2026 agenda and speaker directory.
   agenda2026Page: "https://impactminds.app/",
   speakers2026Page: "https://impactminds.app/palestrantes",
-  // Sponsorship brochure for the 2027 edition, one per language.
+  // Sponsorship brochure for the 2027 edition, one per language (the December
+  // 2026 version), served by the site and opened in its own reader.
   sponsorBrochure: {
     pt: "/docs/impact-minds-2027-patrocinio.pdf",
-    es: "https://drive.google.com/file/d/1bjCznSgOvUYNMZ9l-XhJLAFzA3B4RKcL/view",
-    en: "https://drive.google.com/file/d/1dp8CRHEZDfg0mTaBgdnkl8pHpocIvhEr/view",
+    es: "/docs/impact-minds-2027-patrocinio-es.pdf",
+    en: "/docs/impact-minds-2027-patrocinio-en.pdf",
   },
   // Full report of the 2026 edition (Manaus), one per language.
   report2026: {
