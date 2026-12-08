@@ -10,10 +10,10 @@ import { privacyCopy, privacyPath } from "@/lib/privacy";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
-// Titles: Reasons, the Latimpacto brand typeface (supplied by Latimpacto).
-const reasons = localFont({
-  src: "../fonts/Reasons-Regular.woff2",
-  variable: "--font-reasons",
+// Titles: Gloock.
+const gloock = localFont({
+  src: "../fonts/Gloock-Regular.woff2",
+  variable: "--font-gloock",
   display: "swap",
 });
 
@@ -81,7 +81,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       lang={htmlLang[lang]}
       // The site has its own languages: no browser translation prompt.
       translate="no"
-      className={`${reasons.variable} ${googleSans.variable}`}
+      className={`${gloock.variable} ${googleSans.variable}`}
       data-theme="light"
       suppressHydrationWarning
     >
