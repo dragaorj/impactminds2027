@@ -269,7 +269,7 @@ export default function Speakers({ t, lang, featured = [] }: { t: Dict["speakers
             <H2 id="palestrantes-title" className="max-w-[26ch]">
               {t.title}
             </H2>
-            <p className="mt-5 text-xl font-semibold text-gold md:text-2xl">{t.count}</p>
+            <p className="mt-5 font-display text-2xl text-gold md:text-[1.75rem]">{t.count}</p>
             <p className="mt-2 max-w-[52ch] text-lg leading-relaxed text-ink-2">{t.lead}</p>
           </div>
         </div>

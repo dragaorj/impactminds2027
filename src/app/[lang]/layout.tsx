@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { Open_Sans } from "next/font/google";
+import { Google_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { getDictionary, hasLocale, htmlLang, locales } from "@/lib/i18n";
 import InlineScript from "@/components/InlineScript";
@@ -10,16 +10,13 @@ import { privacyCopy, privacyPath } from "@/lib/privacy";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
-// Titles: Gloock.
 const gloock = localFont({
   src: "../fonts/Gloock-Regular.woff2",
   variable: "--font-gloock",
   display: "swap",
 });
 
-// Subtitles and text: Open Sans (Regular and Semibold), the Latimpacto brand
-// font. It keeps the --font-gsans variable the whole site already reads.
-const googleSans = Open_Sans({
+const googleSans = Google_Sans({
   subsets: ["latin", "latin-ext"],
   variable: "--font-gsans",
   display: "swap",

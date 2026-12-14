@@ -24,11 +24,11 @@ export default function Cartagena({ t }: { t: Dict["cartagena"] }) {
           <h2 id="cartagena-title" className="mt-5 font-display text-[calc(clamp(min(2.5rem,10vw),6vw,5.25rem)-1px)] leading-[1] text-balance text-ink">
             {t.place}
           </h2>
-          <p className="mt-4 flex items-center gap-3 text-[clamp(1.125rem,2vw,1.75rem)] font-semibold leading-tight text-gold" data-nosplit>
+          <p className="mt-4 flex items-center gap-3 font-display text-[clamp(1.5rem,3vw,2.5rem)] leading-tight text-gold" data-nosplit>
             <CalendarBlank aria-hidden className="size-[0.8em] shrink-0" weight="light" />
             {t.dates}
           </p>
-          <p className="mt-8 text-lg font-semibold leading-snug text-brand md:text-xl">
+          <p className="mt-8 font-display text-xl leading-snug text-brand md:text-2xl">
             {t.title}
           </p>
           <div className="mt-8 max-w-[62ch] space-y-5 text-lg leading-relaxed text-ink-2">

@@ -110,7 +110,7 @@ export default async function PrivacyPage({ params }: PageProps<"/[lang]/privacy
                       aria-hidden
                       className="pointer-events-none absolute -right-20 -top-24 -z-10 size-64 rounded-full bg-[radial-gradient(closest-side,rgb(217_184_101/0.2),transparent)]"
                     />
-                    <p className="max-w-[40ch] text-[clamp(1.125rem,2vw,1.375rem)] font-semibold leading-snug text-ink">{p.contactLead}</p>
+                    <p className="max-w-[40ch] font-display text-[clamp(1.5rem,3vw,2.125rem)] leading-[1.1] text-ink">{p.contactLead}</p>
                     <div className="mt-7 flex flex-wrap gap-3" data-nosplit>
                       <a href={`mailto:${PRIVACY_CONTACT}`} className={`${pill} btn-solid`}>
                         <span className="grid size-9 place-items-center rounded-full bg-brand-ink/15">
