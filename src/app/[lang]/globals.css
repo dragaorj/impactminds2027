@@ -156,8 +156,8 @@
   --color-gold: var(--gold);
   --color-danger: var(--danger);
   --color-sun-ink: var(--sun-ink);
-  --font-sans: var(--font-gsans), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-gloock), Georgia, serif;
+  --font-sans: var(--font-text), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-reasons-bold), var(--font-gloock), Georgia, serif;
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
   /* Every hover transition without its own timing eases in gently. */

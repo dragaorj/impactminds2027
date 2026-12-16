@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { Google_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { getDictionary, hasLocale, htmlLang, locales } from "@/lib/i18n";
 import InlineScript from "@/components/InlineScript";
@@ -10,15 +9,29 @@ import { privacyCopy, privacyPath } from "@/lib/privacy";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
+// The Latimpacto type: Reasons Bold, the main face (titles and subtitles);
+// Gloock only stands in for the one sign Reasons lacks (º).
+const reasonsBold = localFont({
+  src: "../fonts/Reasons-Bold.woff2",
+  variable: "--font-reasons-bold",
+  display: "swap",
+});
+
 const gloock = localFont({
   src: "../fonts/Gloock-Regular.woff2",
   variable: "--font-gloock",
   display: "swap",
 });
 
-const googleSans = Google_Sans({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-gsans",
+// Support face: Open Sans, Light for text and Semibold for emphasis (the files
+// Latimpacto supplied, cut to Latin characters). Medium asks fall to Light,
+// bold asks to Semibold.
+const openSans = localFont({
+  src: [
+    { path: "../fonts/OpenSans-Light.woff2", weight: "300", style: "normal" },
+    { path: "../fonts/OpenSans-Semibold.woff2", weight: "600", style: "normal" },
+  ],
+  variable: "--font-text",
   display: "swap",
 });
 
@@ -78,7 +91,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       lang={htmlLang[lang]}
       // The site has its own languages: no browser translation prompt.
       translate="no"
-      className={`${gloock.variable} ${googleSans.variable}`}
+      className={`${reasonsBold.variable} ${gloock.variable} ${openSans.variable}`}
       data-theme="light"
       suppressHydrationWarning
     >
